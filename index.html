@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DUNE: ARRAGAN DOMINION | Descarga el Juego</title>
+    <meta name="description" content="Sobrevive en Arrakis. Estrategia, supervivencia y el control de la especia más valiosa del universo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loader inicial -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-text" id="loader-text"></div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill" id="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- efectos CRT overlays -->
+    <div class="crt-overlay"></div>
+    <div class="grain-overlay"></div>
+    <div class="vignette-overlay"></div>
+
+    <!-- Cursor personalizado -->
+    <div class="custom-cursor" id="cursor"></div>
+
+    <!-- Navegación minimalista -->
+    <nav class="nav">
+        <div class="nav-logo">ARRAGAN DOMINION</div>
+        <div class="nav-links">
+            <a href="#features" class="nav-link">[ Features ]</a>
+            <a href="#download" class="nav-link">[ Descarga ]</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge" id="hero-badge">// PROTOCOLO DE DOMINIO</div>
+            <h1 class="hero-title">
+                <span class="title-line">DUNE</span>
+                <span class="title-sub">ARRAGAN DOMINION</span>
+            </h1>
+            <p class="hero-subtitle" id="hero-subtitle">Domina el desierto. Controla la especia. Sobrevive.</p>
+            <div class="hero-buttons">
+                <a href="#download" class="btn btn-primary" id="btn-download-hero">
+                    <span class="btn-icon">▸</span> DESCARGAR AHORA
+                </a>
+                
+            </div>
+            <div class="hero-scroll">
+                <span class="scroll-text">SCROLL</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+        <div class="hero-particles" id="hero-particles"></div>
+    </section>
+
+    <!-- Sección Features -->
+    <section class="features" id="features">
+        <div class="section-header">
+            <span class="section-tag">// CAPACIDADES</span>
+            <h2 class="section-title">SISTEMA DE JUEGO</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" data-tilt>
+                <div class="feature-icon">☀</div>
+                <h3 class="feature-title">SUPERVIVENCIA</h3>
+                <p class="feature-desc">Gestiona tu agua, tu energía y tu cordura en el hostil planeta de ARRAGAN. El desierto no perdona.</p>
+                <div class="feature-line"></div>
+            </div>
+            <div class="feature-card" data-tilt>
+                <div class="feature-icon">⚔</div>
+                <h3 class="feature-title">ESTRATEGIA</h3>
+                <p class="feature-desc">Comandos tácticos en tiempo real. Construye tu ejército degusanos y controla las rutas de especia.</p>
+                <div class="feature-line"></div>
+            </div>
+            <div class="feature-card" data-tilt>
+                <div class="feature-icon">◈</div>
+                <h3 class="feature-title">EXPLORACIÓN</h3>
+                <p class="feature-desc">Navega por las vastas arenas del Gran Desierto. Descubre enclaves perdidos y ruinas antiguas.</p>
+                <div class="feature-line"></div>
+            </div>
+            <div class="feature-card" data-tilt>
+                <div class="feature-icon">❋</div>
+                <h3 class="feature-title">ECONOMÍA</h3>
+                <p class="feature-desc">Controla el flujo de Especia. Comercia con las Casas Nobles y manipula el mercado interplanetario.</p>
+                <div class="feature-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Lore -->
+    <section class="lore" id="lore">
+        <div class="lore-container">
+            <div class="lore-terminal">
+                <div class="terminal-header">
+                    <span class="terminal-dot"></span>
+                    <span class="terminal-dot"></span>
+                    <span class="terminal-dot"></span>
+                    <span class="terminal-title">arrakis_terminal_v2.4.1.sh</span>
+                </div>
+                <div class="terminal-body">
+                    <div class="terminal-line">
+                        <span class="terminal-prompt">$</span>
+                        <span class="terminal-command">cat > /lore/arrakis.txt << EOF</span>
+                    </div>
+                    <div class="terminal-output" id="lore-text">
+                        <p class="lore-paragraph">> ARRAGAN. El tercer planeta del sistema de Canopus.</p>
+                        <p class="lore-paragraph">> Un mundo de arenas infinitas y peligros ocultos.</p>
+                        <p class="lore-paragraph">> La Especia Melange fluye bajo la superficie...</p>
+                        <p class="lore-paragraph">> Las Casas Noble libran guerras silenciosas por su control.</p>
+                        <p class="lore-paragraph">> Y los Gusanos de Arena vigilan...</p>
+                        <p class="lore-paragraph">> ¿Te unirás a la Resistencia? ¿O Forjarás tu propio destino?</p>
+                    </div>
+                    <div class="terminal-line">
+                        <span class="terminal-prompt">$</span>
+                        <span class="terminal-cursor">_</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Descarga -->
+    <section class="download" id="download">
+        <div class="section-header">
+            <span class="section-tag">// ADQUISICIÓN</span>
+            <h2 class="section-title">DESCARGA EL JUEGO</h2>
+        </div>
+        <div class="download-container">
+            <div class="download-info">
+                <div class="download-version">
+                    <span class="info-label">VERSIÓN</span>
+                    <span class="info-value">v1.0.4-beta</span>
+                </div>
+                <div class="download-size">
+                    <span class="info-label">TAMAÑO</span>
+                    <span class="info-value">~2.4 GB</span>
+                </div>
+                <div class="download-date">
+                    <span class="info-label">ACTUALIZACIÓN</span>
+                    <span class="info-value">17/04/2026</span>
+                </div>
+            </div>
+            <div class="download-platforms">
+                <a href="#" class="download-btn" data-platform="windows">
+                    <span class="platform-icon">◇</span>
+                    <span class="platform-name">WINDOWS</span>
+                    <span class="platform-version">64-bit</span>
+                </a>
+                <a href="#" class="download-btn" data-platform="mac">
+                    <span class="platform-icon">◇</span>
+                    <span class="platform-name">MAC</span>
+                    <span class="platform-version">Universal</span>
+                </a>
+                <a href="#" class="download-btn" data-platform="linux">
+                    <span class="platform-icon">◇</span>
+                    <span class="platform-name">LINUX</span>
+                    <span class="platform-version">.AppImage</span>
+                </a>
+            </div>
+            <div class="download-note">
+                <span class="note-icon">⚠</span>
+                <span class="note-text">Se requiere cuenta de ShadoutM email para descargar</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">ARRAGAN DOMINION</div>
+                <div class="footer-tagline">"Kull wahad. Nunca lo olvidarás."</div>
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">[ PRIVACY ]</a>
+                <a href="#" class="footer-link">[ TERMS ]</a>
+                <a href="#" class="footer-link">[ PRESS ]</a>
+                <a href="#" class="footer-link">[ CONTACT ]</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-btn" aria-label="Twitter">𝕏</a>
+                <a href="#" class="social-btn" aria-label="Discord">◈</a>
+                <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+                <a href="#" class="social-btn" aria-label="Reddit">▤</a>
+            </div>
+            <div class="footer-copyright">
+                <span>© 2026 ARRAGAN DOMINION Studios. Todos los derechos reservados.</span>
+                <span> Dune es una propiedad de Frank Herbert. Este es un proyecto ficticio.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
